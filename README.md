@@ -11,7 +11,7 @@ A command-line Library Management System built using Python and MySQL. It suppor
 ## 💻 Technologies Used
 
 - Python
-- MySQL (via `mysql-connector-python`)
+- MySQL 
 - CLI interface
 
 ## 📁 Project Structure
